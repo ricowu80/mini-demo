@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+paddlepaddle
+paddleocr
+python-multipart
+pdf2image          # 将 PDF 转为图像
+poppler-utils      # pdf2image 的系统依赖（需在 Dockerfile 安装）
+python-docx        # 读取 .docx
+pdfplumber         # 更好地提取 PDF 文本（可选）
